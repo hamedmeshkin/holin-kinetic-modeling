@@ -1,0 +1,82 @@
+# ------------------------------------------------------
+# Research data and generated results: DO NOT COMMIT
+# ------------------------------------------------------
+data/
+datasets/
+raw_data/
+private_data/
+experimental_data/
+results/
+outputs/
+output/
+figures/
+plots/
+checkpoints/
+models/
+notebooks/
+
+# Common experimental data / intermediate formats
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.hdf
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.cif
+*.pdb
+
+# Notebooks often embed experimental output, plots, and secrets.
+# Review and explicitly add sanitized notebooks only if needed.
+*.ipynb
+.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+config.local.*
+
+# Python caches / compiled files
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and packaging
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files and logs
+*.log
+*.tmp
+*.bak
+*~
