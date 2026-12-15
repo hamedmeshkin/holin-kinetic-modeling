@@ -1,0 +1,12 @@
+# Core numerical and plotting dependencies for the simplified holin model.
+# Review against actual imports before publishing; this is a starting point.
+# Python >=3.10
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.7
+pandas>=2.0
+
+# Add only when the corresponding code actually uses them:
+# cma>=3.3             # CMA-ES parameter optimization
+# scikit-learn>=1.3    # ML or cross-validation utilities
+# torch>=2.1           # Neural-network models
